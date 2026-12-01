@@ -7,8 +7,8 @@ import safetyPdf from "../assets/Safety_principle.pdf";
 import shePdf from "../assets/SHE.pdf";
 
 // Company documents
-import aadhaarPdf from "../assets/documents/adhar card.pdf";
-import panPdf from "../assets/documents/Pan card ram naresh.pdf";
+// import aadhaarPdf from "../assets/documents/adhar card.pdf";
+// import panPdf from "../assets/documents/Pan card ram naresh.pdf";
 import gstPdf from "../assets/documents/gst certificate.pdf";
 import udyamPdf from "../assets/documents/Udyam Registration Certificate.pdf";
 import chequePdf from "../assets/documents/cancelled cheque.pdf";
