@@ -20,16 +20,7 @@ import letter1 from  "../assets/documents/appreciation-letter-1.pdf";
 import letter2 from  "../assets/documents/appreciation-letter-2.pdf";
 
 const companyDocuments = [
-  {
-    title: "Aadhaar Card",
-    file: aadhaarPdf,
-    filename: "Aadhaar-Card.pdf",
-  },
-  {
-    title: "PAN Card",
-    file: panPdf,
-    filename: "PAN-Card.pdf",
-  },
+ 
   {
     title: "GST Certificate",
     file: gstPdf,
