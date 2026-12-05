@@ -184,7 +184,7 @@ function AboutUs() {
 
   const tabs = [
     { id: "profile", title: "Company Profile" },
-    { id: "proprietor", title: "Message from the Proprietor" },
+    { id: "owner", title: "Message from the Owner" },
     { id: "safety", title: "Our Safety Principles" },
     { id: "she", title: "SHE Policy" },
     { id: "quality", title: "Quality Assurance Policy" },
@@ -227,12 +227,12 @@ function AboutUs() {
                 services to its clients.
               </p>
 
-              <p>
-                With the proprietor bringing over 35 years of experience
-                in the construction industry, the organization is guided
-                by extensive industry knowledge, practical expertise
-                and a strong commitment to professional standards.
-              </p>
+             <p>
+               With the owner bringing over 35 years of experience
+               in the construction industry, the organization is guided
+               by extensive industry knowledge, practical expertise
+               and a strong commitment to professional standards.
+             </p>
 
               <p>
                 At Global Construction, we believe that quality
@@ -259,11 +259,11 @@ function AboutUs() {
                       <td>Proprietorship</td>
                     </tr>
                     <tr>
-                      <td>Proprietor</td>
+                      <td>Owner</td>
                       <td>Mr. Ram Naresh Vishwakarma</td>
                     </tr>
                     <tr>
-                      <td>Proprietor's Experience</td>
+                      <td>Owner's Experience</td>
                       <td>Over 35 Years in the Construction Industry</td>
                     </tr>
                     <tr>
@@ -299,7 +299,7 @@ function AboutUs() {
               <div className="document-signature">
                 <strong>GLOBAL CONSTRUCTION</strong>
                 <p>R.N. Vishwakarma</p>
-                <p>Proprietor</p>
+                <p>Owner</p>
               </div>
 
               {/* COMPANY DOCUMENTS INSIDE COMPANY PROFILE */}
@@ -341,10 +341,10 @@ function AboutUs() {
             </>
           )}
 
-          {/* 2. MESSAGE FROM THE PROPRIETOR */}
-          {activeTab === "proprietor" && (
+          {/* 2. MESSAGE FROM THE Owner */}
+          {activeTab === "owner" && (
             <>
-              <h2>MESSAGE FROM THE PROPRIETOR</h2>
+              <h2>MESSAGE FROM THE OWNER</h2>
 
               <p>
                 At Global Construction, we firmly believe that the
@@ -357,7 +357,7 @@ function AboutUs() {
               <p>
                 Established in 2012, Global Construction has been
                 guided by the professional experience and industry
-                knowledge of its proprietor, who brings over
+                knowledge of its owner, who brings over
                 35 years of experience in the construction industry.
                 Our journey is driven by a commitment to delivering
                 dependable services, maintaining high professional
@@ -404,7 +404,7 @@ function AboutUs() {
               <div className="document-signature">
                 <p>Warm Regards,</p>
                 <strong>R.N. Vishwakarma</strong>
-                <p>Proprietor</p>
+                <p>Owner</p>
                 <strong>M/s Global Construction</strong>
               </div>
             </>
@@ -466,7 +466,7 @@ function AboutUs() {
                 <p>Thank You.</p>
                 <strong>GLOBAL CONSTRUCTION</strong>
                 <p>Ram Naresh Vishwakarma</p>
-                <p>Proprietor</p>
+                <p>Owner</p>
               </div>
 
               <div className="document-pdf-section">
@@ -578,7 +578,7 @@ function AboutUs() {
                 <p>Thank You.</p>
                 <strong>GLOBAL CONSTRUCTION</strong>
                 <p>R.N. Vishwakarma</p>
-                <p>Proprietor</p>
+                <p>Owner</p>
               </div>
 
               <div className="document-pdf-section">
@@ -692,7 +692,7 @@ function AboutUs() {
               <div className="document-signature">
                 <strong>GLOBAL CONSTRUCTION</strong>
                 <p>Ram Naresh Vishwakarma</p>
-                <p>Proprietor</p>
+                <p>Owner</p>
               </div>
             </>
           )}
