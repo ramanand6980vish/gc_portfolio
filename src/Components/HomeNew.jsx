@@ -919,10 +919,7 @@ export default function HomeNew() {
                                 <strong>08/11/2021</strong>
                             </div>
 
-                            <div className="company-info-item company-info-highlight">
-                                <span>Capability of Labor Providing</span>
-                                <strong>100+</strong>
-                            </div>
+                           
 
                         </div>
                     </div>
