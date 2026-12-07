@@ -502,12 +502,12 @@ export default function HomeNew() {
                                     alt="Mr. Manoj Vishwakarma" />
                             </div>
                             <h3>Mr. Manoj Vishwakarma</h3>
-                            <span className="management-role">Sales and Marketing Manager</span>
+                            <span className="management-role">Senior Manager</span>
                             <div className="management-divider"></div>
                             <ul>
                                 <li>B.Tech (Mechanical)</li>
                                 <li>MBA</li>
-                                <li>Sales and Marketing Manager</li>
+                                <li>Senior Manager</li>
                             </ul>
                         </div>
 
